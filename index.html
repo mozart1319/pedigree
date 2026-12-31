@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedigree Chart — Offline Four-Generation Ancestor Chart Maker</title>
+<meta name="description" content="Make a one-page four-generation pedigree chart offline: 15 fixed ancestor boxes on Letter or A4 landscape. No GEDCOM, no photos, no account. USD 6.99 one-time.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./assets/icon-192.png">
+<link rel="stylesheet" href="./styles.css">
+<style id="pageRule">@page { size: Letter landscape; margin: 10mm; }</style>
+</head>
+<body>
+<header class="top">
+  <h1>Pedigree Chart — Offline Four-Generation Ancestor Chart</h1>
+  <p class="price">USD 6.99 one-time purchase. No subscription, no account, no renewal.</p>
+  <p>Type a name (and optional years) into each of the 15 fixed boxes — yourself, your parents, grandparents and great-grandparents — add an optional title, and print the chart on one landscape page. Everything you type stays on this device and is never uploaded.</p>
+  <ul class="exclusions">
+    <li>No GEDCOM import or export — names and years are typed by you</li>
+    <li>No photos, places, sources or notes fields</li>
+    <li>No descendant, fan or hourglass charts and no relationship calculator</li>
+    <li>No account, uploads, cloud or sync — nothing is stored after you close the page</li>
+    <li>No multi-page poster, family book or drag editor — one fixed chart, one page</li>
+  </ul>
+</header>
+
+<main>
+  <section class="panel" id="controls">
+    <div class="row two">
+      <label>Chart title (optional)
+        <input id="title" type="text" placeholder="The Morgan Family — Ancestors of Alex Morgan">
+      </label>
+      <label>Paper (landscape, one page)
+        <select id="paper"><option value="Letter" selected>US Letter</option><option value="A4">A4</option></select>
+      </label>
+    </div>
+    <div id="personControls"></div>
+    <p class="hint">Limits keep every box readable without clipping: each name up to 40 characters, years up to 24 characters, title up to 60 characters. Empty boxes print with their relationship label. Years are free text as you type them (for example 1962–2020).</p>
+    <div class="row buttons">
+      <button id="sampleBtn" type="button">Load sample family</button>
+      <button id="clearBtn" type="button">Clear all names</button>
+      <button id="printBtn" type="button">Print / save as PDF</button>
+    </div>
+    <p id="status" role="status"></p>
+    <div class="steps">
+      <h2>How the chart is laid out</h2>
+      <ol>
+        <li>You are the single box on the left. Your father and mother sit to the right of you, then the four grandparents, then the eight great-grandparents on the far right. Connector lines join each person to their father and mother.</li>
+        <li>Check each box label against the input labels: for example, your father's mother is in the grandparents column, second from the top, and her parents are the two great-grandparent boxes level with her.</li>
+        <li>Choose <strong>Print / save as PDF</strong>. In the print dialog: landscape, <strong>Actual size / 100%</strong>, one page. The chart below is the only printed page.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="preview" aria-live="polite"></section>
+</main>
+
+<footer>
+  <p>Privacy details: <a href="./PRIVACY.md">PRIVACY.md</a>. Planned Microsoft Store price: USD 6.99 one-time.</p>
+</footer>
+<script src="./app.js"></script>
+</body>
+</html>
