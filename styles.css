@@ -34,13 +34,13 @@ button:disabled{background:#b9b2a4;border-color:#b9b2a4;cursor:not-allowed}
 .chart{position:relative;width:100%;height:calc(100% - 2rem)}
 .sheet:not(:has(.chart-title)) .chart{height:100%}
 .connectors{position:absolute;inset:0;width:100%;height:100%}
-.ped-box{position:absolute;border:1.6px solid #6b7c8c;border-radius:8px;background:#eef3f6;padding:4px 6px;overflow:hidden;display:flex;flex-direction:column;justify-content:center;overflow-wrap:anywhere;word-wrap:break-word}
+.ped-box{position:absolute;border:1.6px solid #6b7c8c;border-radius:8px;background:#eef3f6;padding:4px 6px;overflow:hidden;display:flex;flex-direction:column;justify-content:center;overflow-wrap:anywhere}
 .ped-box.gen0{background:#f7ead2;border-color:#9a4a1c}
 .ped-box.gen1{background:#eef3f6}
 .ped-box.gen2{background:#f3f6f0}
 .ped-box.gen3{background:#f8f5ee}
 .ped-kicker{font-size:.52rem;font-weight:700;letter-spacing:.08em;color:#8a5a1c;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ped-name{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:.95rem;line-height:1.12;text-align:center;color:#26324d}
+.ped-name{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:.95rem;line-height:1.12;text-align:center;color:#26324d;overflow-wrap:anywhere}
 .ped-box.is-empty .ped-name{font-weight:400;font-style:italic;color:#7a8694}
 .ped-years{font-size:.78rem;text-align:center;color:#4a5a6a;margin-top:1px;overflow-wrap:anywhere}
 footer{color:#555;font-size:.92rem}
